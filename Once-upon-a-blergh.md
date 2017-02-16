@@ -15,7 +15,7 @@ you have demonstrated that you are well able to make correct patches, and
 clearly understand the project goals.
 
 Therefore, we would like to invite you to become one of a maintainers of 
-LibreTime. The duties of a maintainer are outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). Below is an excerpt with details a maintainers role.
+LibreTime. The duties of a maintainer are outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). Below is an excerpt detailing a maintainers role.
 
 > 12. To accept or reject a patch, a Maintainer SHALL use the Platform interface.
 > 13. Maintainers SHOULD NOT merge their own patches except in exceptional cases, such as non-responsiveness from other Maintainers for an extended period (more than 1-2 days).
