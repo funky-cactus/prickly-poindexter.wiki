@@ -30,7 +30,9 @@ Thanks again for your hard work!
 Regards,
 ```
 Looks like so:
-----
+
+***
+
 Dear @<name>
 
 Thank you for contributing to LibreTime in a meaningful way. With your patches <list-patches-here> 
@@ -51,4 +53,5 @@ up with the right team membership.
 
 Thanks again for your hard work!
 Regards,
-----
+
+***
