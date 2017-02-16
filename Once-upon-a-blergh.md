@@ -27,7 +27,10 @@ Please let me know if you would like to join the community and I will set you
 up with the right team membership.
 
 Thanks again for your hard work!
+
 Regards,
+
+<yourname>
 ```
 Looks like so:
 
@@ -53,5 +56,7 @@ up with the right team membership.
 
 Thanks again for your hard work!
 Regards,
+
+<yourname>
 
 ***
