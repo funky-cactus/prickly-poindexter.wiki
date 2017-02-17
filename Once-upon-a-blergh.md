@@ -15,7 +15,7 @@ Most of them where written using text snippets from the C4 specification with ch
 ## General Snippets:
 These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
 ### Community Welcome Opening
-Use this opening when communicating with new members of the community.
+Use this or a similar opening to welcome new Contributors to the community.
 ```
 Hello @[name]
 
@@ -58,7 +58,7 @@ to know what OS your install is on and how you installed it.
 
 If you installed from source (ie. by cloning or downloading this repo or a 
 legacy upstream fork) we need to know the exact commit you installed. If you 
-got it from GitHub, navigate to the branch or repo you install and press 
+got it from GitHub, navigate to the branch or repo you installed and press 
 <kbd>Y</kbd> before copying the URL, this is the URL we need to help 
 diagnose your issue.
 
