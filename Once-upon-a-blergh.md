@@ -79,22 +79,29 @@ These snippets are for the use of the project Administrators and help them fulfi
 ### Contributor Invite
 To reach em and maybe assign issues that we know a member Contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
 Can be used for folks that have written proper issues or helped others out immediately. If you are not an
-Administrator and would like to add someone, ask the person and tag the admins with @LibreTime/Administrators
-and we will send out an invite.
+Administrator and would like to add someone, tell the person like below and tag the admins with @LibreTime/Administrators so we can send out an invite.
 ```
 Hi @[name]
 
 Thank you for you recent contribution to LibreTime. We value you 
-as a Contributor and would like to invite you into the Contributors
-Team.
+as a Contributor and I just invited [or: and I'm asking the 
+@LibreTime/Administrators to invite] you to the Contributors
+Team. 
 
 As a team member you can assign issues and use labels etc. You will
-also be reachable through @LibreTime/Contributors. We will keep the
-alias a low volume communications channel and only use it to reach 
-you in case we need to announce important information or have
-urgent security related information.
+also be reachable through the LibreTime/Contributors alias. We will 
+keep the alias a low volume communications channel and only use it 
+to reach you in case we have important announcement or urgent security 
+related information.
 
-[TBD: do this the first time and figure out if it makes sense while finalizing it]
+Feel free to accept or decline the invitation as you see fit. Declining
+it does not make you any less of a Contributor in our view.
+
+Thanks again for being part of the LibreTime community
+
+Regards,
+
+[your name]
 ```
 ### Maintainer Invite 
 Use this on a closed PR that was fun to close and you are convinced that @[name]
