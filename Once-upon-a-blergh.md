@@ -11,11 +11,15 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
 
 # /LibreTime/libretime/wiki/Issue_Snippets
+* [Contributor Snippets](#contributor-snippets)
+* [Maintainer Snippets](#maintainer-snippets)
+* [Administrator Snippets](#administrator-snippets)
+
 Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
 Most of them where written using text snippets from the C4 specification with changes made to make them sound friendly rather than RFCy.
 
-## General Snippets:
+## Contributor Snippets:
 These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
 ### Community Welcome Opening
 Use this or a similar opening to welcome new Contributors to the community.
