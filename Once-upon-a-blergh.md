@@ -9,6 +9,9 @@ Welcome to the prickly-poindexter wiki!
 ```
 Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
+These are the Contributor, Maintainer and Administrator issue answering "cheat" snippets. Feel free to use them as you see fit. 
+
+Feel free to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
 # /LibreTime/libretime/wiki/Issue-Snippets
 * [Contributor Snippets](#contributor-snippets)
@@ -23,14 +26,16 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
   * [Contributor Invite](#contributor-invite)
   * [Maintainer Invite](#maintainer-invite)
 
-Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
+Most of them where written using text snippets from the C4 specification with changes made to make them sound friendly rather than RFCy. Please add more and feel free to improve their wording or anything else on this page.
 
-Most of them where written using text snippets from the C4 specification with changes made to make them sound friendly rather than RFCy.
+## Contributor Snippets
 
-## Contributor Snippets:
 These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
+
 ### Community Welcome
+
 Use this or a similar opening to welcome new Contributors to the community.
+
 ```
 Hello @[name]
 
@@ -123,9 +128,15 @@ Please add some...
 
 These snippets are for the use of the project Administrators and help them fulfill their C4 duties.
 ### Contributor Invite
-To reach em and maybe assign issues that we know a member Contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
-Can be used for folks that have written proper issues or helped others out immediately. If you are not an
-Administrator and would like to add someone, tell the person like below and tag the admins with @LibreTime/Administrators so we can send out an invite.
+To reach em and maybe assign issues that we know a member Contributor has knowledge on. 
+
+Getting on the team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
+
+Can be used for folks that have written proper issues or helped others out immediately. 
+
+If you are not an Administrator and would like to add someone, tag the admins as described 
+so they can send out an invite.
+
 ```
 Hi @[name]
 
