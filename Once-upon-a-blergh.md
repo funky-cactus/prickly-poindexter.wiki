@@ -6,7 +6,66 @@ Welcome to the prickly-poindexter wiki!
 Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
 
-## Maintainer Snippets:
+## General Snippets:
+These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
+### Community Welcome Opening
+Use this opening when communicating with new members of the community.
+```
+Hello @[name]
+
+Welcome to the Airtime Community. We are glad to have you on board. 
+Help us keep LibreTime open and inclusive by following our [Code of Conduct (CoC)](https://github.com/LibreTime/code-of-conduct/blob/master/CODE_OF_CONDUCT.md). 
+Feel free to let us know if [CONTRIBUTING.md](https://github.com/LibreTime/libretime/blob/master/CONTRIBUTING.md)
+is lacking anything you need to get onboarded rapidly.
+```
+
+After this introductory snippet, go on and address the community members needs. The FAQ cases should already contain an answer below.
+### Needs more information
+When an issue needs more info:
+```
+Thank you for your [choose one: feature request, idea, suggestion, solution].
+We are trying to ensure that the release history of LibreTime is a list of 
+meaningful issues logged and solved. To achieve this we need you to help out 
+by only logging explicitly documented and provable issues (see
+[C4:2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process) for 
+details on this process).
+
+I'm sure you have a valid issue at your hands. Please help us narrow it down 
+by providing more information so we can get the docs updated and reproduce it
+on our side.
+
+[insert pointers to what we need to know]
+```
+#### No Version Info
+```
+Please specify the full version of LibreTime you are using. We will also need 
+to know what OS your install is on and how you installed it.
+
+If you installed from source (ie. by cloning this repo or a legacy upstream 
+fork) we need to know the exact commit you installed. Press <kbd>Y</kbd> in 
+GitHub if you are on the branch you have installed before copying any links 
+to ensure this.
+```
+
+Please specify the full version of LibreTime you are using. We will also need 
+to know what OS your install is on and how you installed it.
+
+If you installed from source (ie. by cloning this repo or a legacy upstream 
+fork) we need to know the exact commit you installed. Press <kbd>Y</kbd> in 
+GitHub if you are on the branch you have installed before copying any links 
+to ensure this.
+
+Thanks,
+
+[your name]
+```
+### No error message and logs
+```
+# TBD
+```
+## Administrator Snippets:
+These snippets are for the use of the project Administrators and help them fulfill their C4 duties.
+### Invite 
 ```
 Dear @[name]
 
@@ -14,7 +73,7 @@ Thank you for contributing to LibreTime in a meaningful way. With your patches [
 you have demonstrated that you are well able to make correct patches, and 
 clearly understand the project goals.
 
-Therefore, we would like to invite you to become one of a maintainers of 
+Therefore, we would like to invite you to become one of the maintainers of 
 LibreTime. The duties of a maintainer are outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). Below is an excerpt detailing a maintainers role.
 
 > 12. To accept or reject a patch, a Maintainer SHALL use the Platform interface.
@@ -30,34 +89,5 @@ Thanks again for your hard work!
 
 Regards,
 
-[yourname]
+[your name]
 ```
-Looks like so:
-
-***
-
-Dear @[name]
-
-Thank you for contributing to LibreTime in a meaningful way. With your patches [list-patches-here]
-you have demonstrated that you are well able to make correct patches, and 
-clearly understand the project goals.
-
-Therefore, we would like to invite you to become one of a maintainers of 
-LibreTime. The duties of a maintainer are outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). Below is an excerpt detailing a maintainers role.
-
-> 12. To accept or reject a patch, a Maintainer SHALL use the Platform interface.
-> 13. Maintainers SHOULD NOT merge their own patches except in exceptional cases, such as non-responsiveness from other Maintainers for an extended period (more than 1-2 days).
-> 14. Maintainers SHALL NOT make value judgments on correct patches.
-> 15. Maintainers SHALL merge correct patches from other Contributors rapidly.
-> 16. Maintainers MAY merge incorrect patches from other Contributors with the goals of (a) ending fruitless discussions, (b) capturing toxic patches in the historical record, (c) engaging with the Contributor on improving their patch quality.
-
-Please let me know if you would like to join the community and I will set you 
-up with the right team membership.
-
-Thanks again for your hard work!
-
-Regards,
-
-[yourname]
-
-***
