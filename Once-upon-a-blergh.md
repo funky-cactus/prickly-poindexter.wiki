@@ -97,7 +97,7 @@ related information.
 Feel free to accept or decline the invitation as you see fit. Declining
 it does not make you any less of a Contributor in our view.
 
-Thanks again for being part of the LibreTime community
+Thanks again for being part of the LibreTime community!
 
 Regards,
 
