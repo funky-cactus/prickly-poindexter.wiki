@@ -1,3 +1,4 @@
+# Random
 Welcome to the prickly-poindexter wiki!
 
 ![Their biggest mistake was bringing Rachael Ray and Emeril to tour the lab and sign off on the project.  That's when Spielberg caught wind of it.](https://imgs.xkcd.com/comics/forks_and_spoons.png)
@@ -5,6 +6,11 @@ Welcome to the prickly-poindexter wiki!
 ```
 Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
+
+# /LibreTime/libretime/wiki/Issue_Snippets
+Feel free to use the snippets as you see fit and also to change them so make sense depending on the situation.
+
+Most of them where written using text snippets from the C4 specification with changes made to be more friendly.
 
 ## General Snippets:
 These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
@@ -19,9 +25,14 @@ Feel free to let us know if [CONTRIBUTING.md](https://github.com/LibreTime/libre
 is lacking anything you need to get onboarded rapidly.
 ```
 
-After this introductory snippet, go on and address the community members needs. The FAQ cases might contain an answer below. If you need to craft one, please consider adding it below so other maintainers can profit.
+After this introductory snippet, go on and address the community members 
+needs. The FAQ cases might contain an answer below. If you need to craft 
+one, please consider adding it below so other maintainers can profit.
+
 ### Needs more information
+
 When an issue needs more info:
+
 ```
 Hello @[name]
 
@@ -38,7 +49,9 @@ on our side.
 
 [insert pointers to what we need to know]
 ```
+
 #### No Version Info
+
 ```
 Please specify the full version of LibreTime you are using. We will also need 
 to know what OS your install is on and how you installed it.
@@ -52,13 +65,19 @@ Thanks,
 
 [your name]
 ```
-### No error message and logs
+
+### No error message and/or logs
+
 ```
 # TBD
 ```
+
 ## Administrator Snippets:
+
 These snippets are for the use of the project Administrators and help them fulfill their C4 duties.
+
 ### Invite 
+
 ```
 Dear @[name]
 
@@ -84,7 +103,9 @@ Regards,
 
 [your name]
 ```
+
 When the contributor accepts
+
 ```
 Hi @[name]
 
@@ -100,7 +121,9 @@ Regards,
 
 [your name]
 ```
+
 When the contributor declines
+
 ```
 Hi @[name]
 
