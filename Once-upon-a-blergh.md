@@ -12,13 +12,13 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 
 # /LibreTime/libretime/wiki/Issue_Snippets
 * [Contributor Snippets](#contributor-snippets)
-* * [Community Welcome](#community-welcome)
-* * [Needs more Information](#needs-more-information)
-* * * [No Version Info](#no-version-info)
+  * [Community Welcome](#community-welcome)
+  * [Needs more Information](#needs-more-information)
+    * [No Version Info](#no-version-info)
 * [Maintainer Snippets](#maintainer-snippets)
 * [Administrator Snippets](#administrator-snippets)
-* * [Contributor Invite](#contributor-invite)
-* * [Maintainer Invite](#maintainer-invite)
+  * [Contributor Invite](#contributor-invite)
+  * [Maintainer Invite](#maintainer-invite)
 
 Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
