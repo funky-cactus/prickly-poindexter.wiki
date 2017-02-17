@@ -137,7 +137,7 @@ Team.
 As a team member you can assign issues and use labels etc. You will
 also be reachable through the LibreTime/Contributors alias. We will 
 keep the alias a low volume communications channel and only use it 
-to reach you in case we have important announcement or urgent security 
+to reach you in case we have important announcements or urgent security 
 related information.
 
 Feel free to accept or decline the invitation as you see fit. Declining
