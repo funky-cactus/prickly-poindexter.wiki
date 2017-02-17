@@ -77,7 +77,7 @@ Thanks,
 
 These snippets are for the use of the project Administrators and help them fulfill their C4 duties.
 ### Contributor Invite
-To reach em and maybe assign issues that we know a member contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all contributors can be reached through `@LibreTime/Contributors`. 
+To reach em and maybe assign issues that we know a member Contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
 ### Maintainer Invite 
 
 ```
@@ -89,7 +89,7 @@ you have demonstrated that you are well able to make correct
 patches, and clearly understand the project goals.
 
 Therefore, we would like to invite you to become one of the 
-maintainers of LibreTime. The duties of a maintainer are 
+Maintainers of LibreTime. The duties of a Maintainer are 
 outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). 
 Below is an excerpt:
 
@@ -99,7 +99,7 @@ Below is an excerpt:
 > 15. Maintainers SHALL merge correct patches from other Contributors rapidly.
 > 16. Maintainers MAY merge incorrect patches from other Contributors with the goals of (a) ending fruitless discussions, (b) capturing toxic patches in the historical record, (c) engaging with the Contributor on improving their patch quality.
 
-Please let me know if you would like to join the maintainer team
+Please let me know if you will join the Maintainers team
 and I will set you up with the right membership.
 
 Thanks again for your hard work!
@@ -109,7 +109,7 @@ Regards,
 [your name]
 ```
 
-When the contributor accepts
+When the Contributor accepts
 
 ```
 Hi @[name]
@@ -119,7 +119,7 @@ the Maintainers team. As a member of that team you can now merge pull requests o
 the main LibreTime repos.
 
 To make life easier for maintainers we have prepared some snippets to use when 
-engaging with the community in your capacity as a maintainer. You can find them 
+engaging with the community in your capacity as a Maintainer. You can find them 
 in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel 
 free to edit them and add more as you see fit.
 
@@ -132,13 +132,13 @@ Regards,
 [your name]
 ```
 
-When the contributor declines
+If the Contributor declines
 
 ```
 Hi @[name]
 
 Thank you for getting back to me. Regardless of your decision, having you on board
-as a contributor is valuable to us.
+as a Contributor is valuable to us.
 
 Let us know if your situation changes and you are ready to reconsider our offer.
 
