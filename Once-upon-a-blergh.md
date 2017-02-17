@@ -75,8 +75,9 @@ Thanks,
 ## Administrator Snippets:
 
 These snippets are for the use of the project Administrators and help them fulfill their C4 duties.
-
-### Invite 
+### Contributor Invite
+To reach em and maybe assign issues that we know a member contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all contributors can be reached through `@LibreTime/Contributors`. 
+### Maintainer Invite 
 
 ```
 Dear @[name]
