@@ -79,14 +79,16 @@ These snippets are for the use of the project Administrators and help them fulfi
 ### Contributor Invite
 To reach em and maybe assign issues that we know a member Contributor has knowledge on. Getting on the Team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
 ### Maintainer Invite 
-
+Use this on a closed PR that was fun to close and you are convinced that @[name]
+is a worthy Maintainer. Invite Contributors after they make a couple of
+contributions without hesitating.
 ```
 Dear @[name]
 
 Thank you for contributing to LibreTime in a meaningful way. With 
-contributions such as [add some examples]
-you have demonstrated that you are well able to make correct 
-patches, and clearly understand the project goals.
+contributions such as this one you have demonstrated that you are 
+well able to make correct patches, and clearly understand the 
+project goals.
 
 Therefore, we would like to invite you to become one of the 
 Maintainers of LibreTime. The duties of a Maintainer are 
