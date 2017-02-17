@@ -115,9 +115,14 @@ Thank you for getting back to me and welcome aboard. I sent you a GitHub invite 
 the Maintainers team. As a member of that team you can now merge pull requests on
 the main LibreTime repos.
 
-To make life easier for maintainers we have prepared some snippets to use when engaging
-with the community in your capacity as a maintainer. You can find them in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel free to edit them
-and add more as you see fit.
+To make life easier for maintainers we have prepared some snippets to use when 
+engaging with the community in your capacity as a maintainer. You can find them 
+in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel 
+free to edit them and add more as you see fit.
+
+You will also be notified when people try to reach the @LibreTime/Maintainers
+team identifier. In fact everyone should have just been messaged. (Say hi to
+our new maintainer folks :wink:)
 
 Regards,
 
