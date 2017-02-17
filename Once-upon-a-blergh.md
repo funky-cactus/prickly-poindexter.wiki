@@ -47,15 +47,6 @@ If you installed from source (ie. by cloning this repo or a legacy upstream
 fork) we need to know the exact commit you installed. Press <kbd>Y</kbd> in 
 GitHub if you are on the branch you have installed before copying any links 
 to ensure this.
-```
-
-Please specify the full version of LibreTime you are using. We will also need 
-to know what OS your install is on and how you installed it.
-
-If you installed from source (ie. by cloning this repo or a legacy upstream 
-fork) we need to know the exact commit you installed. Press <kbd>Y</kbd> in 
-GitHub if you are on the branch you have installed before copying any links 
-to ensure this.
 
 Thanks,
 
