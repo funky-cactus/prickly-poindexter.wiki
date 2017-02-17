@@ -14,7 +14,10 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 * [Contributor Snippets](#contributor-snippets)
   * [Community Welcome](#community-welcome)
   * [Needs more Information](#needs-more-information)
-    * [No Version Info](#no-version-info)
+    * [Provide Version Info](#provide-version-info)
+    * [Provide Error Message](#provide-error-message)
+    * [Provide Logs](#provide-logs)
+    * [Provide Screenshots](#provide-screenshots)
 * [Maintainer Snippets](#maintainer-snippets)
 * [Administrator Snippets](#administrator-snippets)
   * [Contributor Invite](#contributor-invite)
@@ -62,7 +65,7 @@ on our side.
 [insert pointers to what we need to know]
 ```
 
-#### No Version Info
+#### Provide Version Info
 
 ```
 Please specify the full version of LibreTime you are using. We will also need 
@@ -79,13 +82,34 @@ Thanks,
 [your name]
 ```
 
-### No Error Message
+#### Provide Error Message
 
 ```
-# TBD
+Please supply us with the exact error message by copy pasting it below.
+
+Thanks,
+
+[your name]
 ```
 
-### No Logs
+#### Provide Logs
+
+```
+Please try trimming down the log to the part where you suspect 
+the error happens while leaving enough context for us to see
+what is going on. Often the lines before and after an error
+are just as interesting as the error line itself. It usually
+makes sense to include 10-20 lines of log both before and after 
+the error message.
+
+If you cannot trim a log file down to a sensible size, consider
+uploading it to a [gist](https://gist.github.com) and post the
+link. Remember, developers are usually fast at scanning a log.
+
+# to be finished, needs some real world cases with users log paths and actual example to pick from
+```
+
+## Provide Screenshots
 
 ```
 # TBD
