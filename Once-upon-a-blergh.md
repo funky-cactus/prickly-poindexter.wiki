@@ -56,10 +56,11 @@ on our side.
 Please specify the full version of LibreTime you are using. We will also need 
 to know what OS your install is on and how you installed it.
 
-If you installed from source (ie. by cloning this repo or a legacy upstream 
-fork) we need to know the exact commit you installed. If you got it from 
-GitHub, navigate to the branch or repo you install and press <kbd>Y</kbd>
-before copying the URL, this is the URL we need to help diagnose your issue.
+If you installed from source (ie. by cloning or downloading this repo or a 
+legacy upstream fork) we need to know the exact commit you installed. If you 
+got it from GitHub, navigate to the branch or repo you install and press 
+<kbd>Y</kbd> before copying the URL, this is the URL we need to help 
+diagnose your issue.
 
 Thanks,
 
