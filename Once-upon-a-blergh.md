@@ -132,7 +132,7 @@ Hi @[name]
 Thank you for getting back to me. Regardless of your decision, having you on board
 as a contributor is valuable to us.
 
-Let us know if you situation changes and you are ready to reconsider our offer.
+Let us know if your situation changes and you are ready to reconsider our offer.
 
 Thanks again for being part of our community.
 
