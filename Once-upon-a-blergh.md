@@ -132,7 +132,7 @@ These snippets are for the use of the project Administrators and help them fulfi
 ### Contributor Invite
 To reach em and maybe assign issues that we know a member Contributor has knowledge on. 
 
-Getting on the team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/Contributors`. 
+Getting on the team behind this has no write rights to the repos but all Contributors can be reached through `@LibreTime/contributors`. 
 
 Can be used for folks that have written proper issues or helped others out immediately. 
 
@@ -144,11 +144,11 @@ Hi @[name]
 
 Thank you for you recent contribution to LibreTime. We value you 
 as a Contributor and I just invited [or: and I'm asking the 
-@LibreTime/Administrators to invite] you to the Contributors
+@LibreTime/administrators to invite] you to the Contributors
 Team. 
 
 As a team member you can assign issues and use labels etc. You will
-also be reachable through the LibreTime/Contributors alias. We will 
+also be reachable through the LibreTime/contributors alias. We will 
 keep the alias a low volume communications channel and only use it 
 to reach you in case we have important announcements or urgent security 
 related information.
@@ -213,7 +213,7 @@ engaging with the community in your capacity as a Maintainer. You can find them
 in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue-Snippets). Feel 
 free to edit them and add more as you see fit.
 
-You will also be notified when people try to reach the @LibreTime/Maintainers
+You will also be notified when people try to reach the @LibreTime/maintainers
 team identifier. In fact everyone should have just been messaged so they can
 welcome you aboard.
 
