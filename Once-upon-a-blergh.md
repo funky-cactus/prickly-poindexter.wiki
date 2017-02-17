@@ -93,3 +93,34 @@ Regards,
 
 [your name]
 ```
+When the contributor accepts
+```
+Hi @[name]
+
+Thank you for getting back to me and welcome aboard. I sent you a GitHub invite to
+the Maintainers team. As a member of that team you can now merge pull requests on
+the main LibreTime repos.
+
+To make life easier for maintainers we have prepared some snippets to use when engaging
+with the community in your capacity as a maintainer. You can find them in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel free to edit them
+and add more as you see fit.
+
+Regards,
+
+[your name]
+```
+When the contributor declines
+```
+Hi @[name]
+
+Thank you for getting back to me. Regardless of your decision, having you on board
+as a contributor is valuable to us.
+
+Let us know if you situation changes and you are ready to reconsider our offer.
+
+Thanks again for being part of our community.
+
+Regards,
+
+[your name]
+```
