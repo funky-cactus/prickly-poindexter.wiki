@@ -163,6 +163,10 @@ Regards,
 [your name]
 ```
 ### Maintainer Invite 
+> A new Contributor who makes correct patches, who clearly 
+> understands the project goals, and the process SHOULD be 
+> invited to become a Maintainer.
+
 Use this on a closed PR that was fun to close and you are convinced that @[name]
 is a worthy Maintainer. Invite Contributors after they make a couple of
 contributions without hesitating.
