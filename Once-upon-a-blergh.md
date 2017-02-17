@@ -12,8 +12,13 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 
 # /LibreTime/libretime/wiki/Issue_Snippets
 * [Contributor Snippets](#contributor-snippets)
+** [Community Welcome](#community-welcome)
+** [Needs more Information](#needs-more-information)
+*** [No Version Info](#no-version-info)
 * [Maintainer Snippets](#maintainer-snippets)
 * [Administrator Snippets](#administrator-snippets)
+** [Contributor Invite](#contributor-invite)
+** [Maintainer Invite](#maintainer-invite)
 
 Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
@@ -21,7 +26,7 @@ Most of them where written using text snippets from the C4 specification with ch
 
 ## Contributor Snippets:
 These snippets are made available to everyone who would like to help out with triaging bugs and supportings users.
-### Community Welcome Opening
+### Community Welcome
 Use this or a similar opening to welcome new Contributors to the community.
 ```
 Hello @[name]
@@ -36,7 +41,7 @@ After this introductory snippet, go on and address the community members
 needs. The FAQ cases might contain an answer below. If you need to craft 
 one, please consider adding it below so other Maintainers can profit.
 
-### Needs more information
+### Needs more Information
 
 When an issue needs more info:
 
@@ -74,11 +79,21 @@ Thanks,
 [your name]
 ```
 
-### No error message and/or logs
+### No Error Message
 
 ```
 # TBD
 ```
+
+### No Logs
+
+```
+# TBD
+```
+
+## Maintainer Snippets
+
+Please add some...
 
 ## Administrator Snippets:
 
