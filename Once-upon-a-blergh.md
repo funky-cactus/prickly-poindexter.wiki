@@ -10,7 +10,7 @@ Welcome to the prickly-poindexter wiki!
 Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
 
-# /LibreTime/libretime/wiki/Issue_Snippets
+# /LibreTime/libretime/wiki/Issue-Snippets
 * [Contributor Snippets](#contributor-snippets)
   * [Community Welcome](#community-welcome)
   * [Needs more Information](#needs-more-information)
@@ -193,7 +193,7 @@ the main LibreTime repos.
 
 To make life easier for Maintainers we have prepared some snippets to use when 
 engaging with the community in your capacity as a Maintainer. You can find them 
-in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel 
+in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue-Snippets). Feel 
 free to edit them and add more as you see fit.
 
 You will also be notified when people try to reach the @LibreTime/Maintainers
