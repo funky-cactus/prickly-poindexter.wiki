@@ -9,11 +9,13 @@ Welcome to the prickly-poindexter wiki!
 ```
 Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
+
+# /LibreTime/libretime/wiki/Issue-Snippets
 These are the Contributor, Maintainer and Administrator issue answering "cheat" snippets. Feel free to use them as you see fit. 
 
 Feel free to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
-# /LibreTime/libretime/wiki/Issue-Snippets
+
 * [Contributor Snippets](#contributor-snippets)
   * [Community Welcome](#community-welcome)
   * [Needs more Information](#needs-more-information)
