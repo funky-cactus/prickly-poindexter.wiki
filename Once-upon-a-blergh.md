@@ -99,8 +99,8 @@ Below is an excerpt:
 > 15. Maintainers SHALL merge correct patches from other Contributors rapidly.
 > 16. Maintainers MAY merge incorrect patches from other Contributors with the goals of (a) ending fruitless discussions, (b) capturing toxic patches in the historical record, (c) engaging with the Contributor on improving their patch quality.
 
-Please let me know if you would like to join the community and I will set you 
-up with the right team membership.
+Please let me know if you would like to join the maintainer team
+and I will set you up with the right membership.
 
 Thanks again for your hard work!
 
