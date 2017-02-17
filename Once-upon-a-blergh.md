@@ -8,7 +8,7 @@ Linking gh: https://github.com/funky-cactus/prickly-poindexter/issues/1
 ```
 
 # /LibreTime/libretime/wiki/Issue_Snippets
-Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation.
+Feel free to use the snippets as you see fit and also to change them so they make sense depending on the situation (ie. use Cheers vs. Regards or sprinkle with emojis).
 
 Most of them where written using text snippets from the C4 specification with changes made to make them sound friendly rather than RFCy.
 
@@ -124,8 +124,8 @@ in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel
 free to edit them and add more as you see fit.
 
 You will also be notified when people try to reach the @LibreTime/Maintainers
-team identifier. In fact everyone should have just been messaged. (Say hi to
-our new maintainer folks :wink:)
+team identifier. In fact everyone should have just been messaged so they can
+welcome you aboard.
 
 Regards,
 
