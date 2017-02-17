@@ -13,16 +13,18 @@ Use this opening when communicating with new members of the community.
 ```
 Hello @[name]
 
-Welcome to the Airtime Community. We are glad to have you on board. 
+Welcome to the LibreTime community. We are glad to have you on board. 
 Help us keep LibreTime open and inclusive by following our [Code of Conduct (CoC)](https://github.com/LibreTime/code-of-conduct/blob/master/CODE_OF_CONDUCT.md). 
 Feel free to let us know if [CONTRIBUTING.md](https://github.com/LibreTime/libretime/blob/master/CONTRIBUTING.md)
 is lacking anything you need to get onboarded rapidly.
 ```
 
-After this introductory snippet, go on and address the community members needs. The FAQ cases should already contain an answer below.
+After this introductory snippet, go on and address the community members needs. The FAQ cases might contain an answer below. If you need to craft one, please consider adding it below so other maintainers can profit.
 ### Needs more information
 When an issue needs more info:
 ```
+Hello @[name]
+
 Thank you for your [choose one: feature request, idea, suggestion, solution].
 We are trying to ensure that the release history of LibreTime is a list of 
 meaningful issues logged and solved. To achieve this we need you to help out 
