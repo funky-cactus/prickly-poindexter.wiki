@@ -27,7 +27,7 @@ is lacking anything you need to get onboarded rapidly.
 
 After this introductory snippet, go on and address the community members 
 needs. The FAQ cases might contain an answer below. If you need to craft 
-one, please consider adding it below so other maintainers can profit.
+one, please consider adding it below so other Maintainers can profit.
 
 ### Needs more information
 
@@ -145,7 +145,7 @@ Thank you for getting back to me and welcome aboard. I sent you a GitHub invite 
 the Maintainers team. As a member of that team you can now merge pull requests on
 the main LibreTime repos.
 
-To make life easier for maintainers we have prepared some snippets to use when 
+To make life easier for Maintainers we have prepared some snippets to use when 
 engaging with the community in your capacity as a Maintainer. You can find them 
 in the [wiki](https://github.com/LibreTime/libretime/wiki/Issue_Snippets). Feel 
 free to edit them and add more as you see fit.
