@@ -333,6 +333,9 @@ have reasons for their behaviour beyond our understanding.
 Keep this in mind when blocking someone and always consider
 all involved parties.
 
+You should go re-read the [CoC](https://github.com/LibreTime/code-of-conduct/blob/master/CODE_OF_CONDUCT.md)
+before taking this drastic measure, it could help you 
+get a different perspective on things.
 ```
 # TBD (for hopefully obvious reasons)
 ```
