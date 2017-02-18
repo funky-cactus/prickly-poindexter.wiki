@@ -206,15 +206,11 @@ Maintainers of LibreTime. The duties of a Maintainer are
 outlined in [C4, 2.4](https://rfc.zeromq.org/spec:42/C4/#24-development-process). 
 Below is an excerpt:
 
-> 12) To accept or reject a patch, a Maintainer SHALL use the Platform interface.
->
-> 13) Maintainers SHOULD NOT merge their own patches except in exceptional cases, such as non-responsiveness from other Maintainers for an extended period (more than 1-2 days).
->
-> 14) Maintainers SHALL NOT make value judgments on correct patches.
->
-> 15) Maintainers SHALL merge correct patches from other Contributors rapidly.
->
-> 16) Maintainers MAY merge incorrect patches from other Contributors with the goals of (a) ending fruitless discussions, (b) capturing toxic patches in the historical record, (c) engaging with the Contributor on improving their patch quality.
+> 12. To accept or reject a patch, a Maintainer SHALL use the Platform interface.
+> 13. Maintainers SHOULD NOT merge their own patches except in exceptional cases, such as non-responsiveness from other Maintainers for an extended period (more than 1-2 days).
+> 14. Maintainers SHALL NOT make value judgments on correct patches.
+> 15. Maintainers SHALL merge correct patches from other Contributors rapidly.
+> 16. Maintainers MAY merge incorrect patches from other Contributors with the goals of (a) ending fruitless discussions, (b) capturing toxic patches in the historical record, (c) engaging with the Contributor on improving their patch quality.
 
 Please let me know if you will join the Maintainers team
 and I will set you up with the right membership.
