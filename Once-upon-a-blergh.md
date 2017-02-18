@@ -268,7 +268,7 @@ Regards,
 > **inactive for an extended period of time**, or who 
 > repeatedly fail to apply this process accurately.
 
-If a Maintainer falls under these criteria, please  
+If a Maintainer falls under these criteria, please
 open an issue addressing this. 
 
 In the case of inactivity (after you have exhausted 
