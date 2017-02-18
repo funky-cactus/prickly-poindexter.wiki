@@ -245,22 +245,35 @@ Regards,
 
 ### Inactive Maintainer Removal
 
-> 4. Administrators SHOULD remove Maintainers who are inactive for an extended period of time, or who repeatedly fail to apply this process accurately.
+> 4. Administrators SHOULD remove Maintainers who are 
+> inactive for an extended period of time, or who 
+> repeatedly fail to apply this process accurately.
 
-If a Maintainer falls under these criteria, please remove the Maintainer from the Maintainers team and open an issue addressing this. 
+If a Maintainer falls under these criteria, please 
+remove the Maintainer from the Maintainers team and 
+open an issue addressing this. 
 
-In the case of inactivity (after you have exhausted ways of contacting the Maintainer and it is obvious that he/she is not simply on a prolonged leave or vacation).
+In the case of inactivity (after you have exhausted 
+ways of contacting the Maintainer and it is obvious 
+that he/she is not simply on a prolonged leave or 
+vacation).
 
 ```
 Hello @LibreTime/maintainers
 
-I will remove @[name] from the Maintainers team due to his [or her] inactivity over an extended period of time.
+I will remove @[name] from the Maintainers team due to 
+his [or her] inactivity over an extended period of time.
 
-In the name of the LibreTime community, I would like to thank @[name] for his [or her] contribution to LibreTime.
+In the name of the LibreTime community, I would like to 
+thank @[name] for his [or her] contribution to LibreTime.
 
-@[name], if you would like to stay on the team, let us know as soon as possible.
+@[name], if you would like to stay on the team, let us 
+know as soon as possible.
 
-If I do not hear from @[name] or another community member with information regarding @[name]s inactivity in two weeks time, I will finalize removing him [or her] from the Maintainers team.
+If I do not hear from @[name] or another community member 
+with information regarding @[name]s inactivity in two 
+weeks time, I will finalize removing him [or her] from 
+the Maintainers team.
 
 Regards,
 
@@ -275,5 +288,29 @@ In the case of not following process:
 
 ### Bad Actor Block
 
-> 5. Administrators SHOULD block or ban "bad actors" who cause stress and pain to others in the project. This should be done after public discussion, with a chance for all parties to speak. A bad actor is someone who repeatedly ignores the rules and culture of the project, who is needlessly argumentative or hostile, or who is offensive, and who is unable to self-correct their behavior when asked to do so by others.
+> 5. Administrators SHOULD block or ban "bad actors" 
+> who cause stress and pain to others in the project. 
+> This should be done after public discussion, with a 
+> chance for all parties to speak. A bad actor is 
+> someone who repeatedly ignores the rules and culture 
+> of the project, who is needlessly argumentative or 
+> hostile, or who is offensive, and who is unable to 
+> self-correct their behavior when asked to do so 
+> by others.
 
+This should only be used after public discussion and 
+to inform the community as well as the "bad actor". 
+Blocking or banning someone should not have the effect 
+of a shadow ban, everything is expected to be in the 
+open and understandable to both the banee and the 
+community at large.
+
+This should not be used in any way to denunciate the 
+person we are blocking. Unfortunately, he or she may 
+have reasons for their behaviour beyond our understanding. 
+Keep this in mind when blocking someone and always consider
+all involved parties.
+
+```
+# TBD (for hopefully obvious reasons)
+```
