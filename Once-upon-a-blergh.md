@@ -24,6 +24,7 @@ Feel free to change them so they make sense depending on the situation (ie. use 
     * [Provide Logs](#provide-logs)
     * [Provide Screenshots](#provide-screenshots)
 * [Maintainer Snippets](#maintainer-snippets)
+  * [Consensus Needed](#consensus-needed)
 * [Administrator Snippets](#administrator-snippets)
   * [Contributor Invite](#contributor-invite)
   * [Maintainer Invite](#maintainer-invite)
@@ -58,10 +59,6 @@ one, please consider adding it below so other Maintainers can profit.
 
 > The user or Contributor SHOULD write the issue 
 > by describing the problem they face or observe.
->
-> The user or Contributor SHOULD seek consensus on 
-> the accuracy of their observation, and the value 
-> of solving the problem.
 >
 > Users SHALL NOT log feature requests, ideas, suggestions, 
 > or any solutions to problems that are not explicitly 
@@ -138,7 +135,17 @@ link. Remember, developers are usually fast at scanning a log.
 
 ## Maintainer Snippets
 
-Please add some...
+Please add more...
+
+### Consensus Needed
+
+> The user or Contributor SHOULD seek consensus on 
+> the accuracy of their observation, and the value 
+> of solving the problem.
+
+```
+# TDB
+```
 
 ## Administrator Snippets:
 
