@@ -246,7 +246,7 @@ Regards,
 
 ### Inactive Maintainer Removal
 
-> 4. Administrators SHOULD remove Maintainers who are 
+> Administrators SHOULD remove Maintainers who are 
 > **inactive for an extended period of time**, or who 
 > repeatedly fail to apply this process accurately.
 
@@ -282,7 +282,7 @@ Regards,
 
 ### Failure to Follow Process
 
-> 4. Administrators SHOULD remove Maintainers who are 
+> Administrators SHOULD remove Maintainers who are 
 > inactive for an extended period of time, or who 
 > **repeatedly fail to apply this process accurately**.
 
@@ -292,7 +292,7 @@ Regards,
 
 ### Bad Actor Block
 
-> 5. Administrators SHOULD block or ban "bad actors" 
+> Administrators SHOULD block or ban "bad actors" 
 > who cause stress and pain to others in the project. 
 > This should be done after public discussion, with a 
 > chance for all parties to speak. A bad actor is 
