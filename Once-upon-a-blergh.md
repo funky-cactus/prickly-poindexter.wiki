@@ -28,6 +28,7 @@ Feel free to change them so they make sense depending on the situation (ie. use 
   * [Contributor Invite](#contributor-invite)
   * [Maintainer Invite](#maintainer-invite)
   * [Inactive Maintainer Removal](#inactive-maintainer-removal)
+  * [Failure to Follow Process](#failure-to-follow-process)
   * [Bad Actor Block](#bad-actor-block)
 
 Most of them where written using text snippets from the C4 specification with changes made to make them sound friendly rather than RFCy. Please add more and feel free to improve their wording or anything else on this page.
@@ -246,7 +247,7 @@ Regards,
 ### Inactive Maintainer Removal
 
 > 4. Administrators SHOULD remove Maintainers who are 
-> inactive for an extended period of time, or who 
+> **inactive for an extended period of time**, or who 
 > repeatedly fail to apply this process accurately.
 
 If a Maintainer falls under these criteria, please  
@@ -279,7 +280,11 @@ Regards,
 [your name]
 ```
 
-In the case of not following process:
+### Failure to Follow Process
+
+> 4. Administrators SHOULD remove Maintainers who are 
+> inactive for an extended period of time, or who 
+> **repeatedly fail to apply this process accurately**.
 
 ```
 # TBD
