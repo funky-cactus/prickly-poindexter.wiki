@@ -56,6 +56,17 @@ one, please consider adding it below so other Maintainers can profit.
 
 ### Needs more Information
 
+> The user or Contributor SHOULD write the issue 
+> by describing the problem they face or observe.
+>
+> The user or Contributor SHOULD seek consensus on 
+> the accuracy of their observation, and the value 
+> of solving the problem.
+>
+> Users SHALL NOT log feature requests, ideas, suggestions, 
+> or any solutions to problems that are not explicitly 
+> documented and provable.
+
 When an issue needs more info:
 
 ```
