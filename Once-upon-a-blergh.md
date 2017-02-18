@@ -144,7 +144,7 @@ so they can send out an invite.
 ```
 Hi @[name]
 
-Thank you for you recent contribution to LibreTime. We value you 
+Thank you for your recent contribution to LibreTime. We value you 
 as a Contributor and I just invited [or: and I'm asking the 
 @LibreTime/administrators to invite] you to the Contributors
 Team. 
@@ -264,7 +264,7 @@ If I do not hear from @[name] or another community member with information regar
 
 Regards,
 
-[you name]
+[your name]
 ```
 
 In the case of not following process:
